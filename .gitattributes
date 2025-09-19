@@ -1,0 +1,17 @@
+# Maven
+/target/
+
+# Gradle
+/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
